@@ -1,6 +1,6 @@
 🎵 VibeTunes – Web Music Player
 
-[Live Demo](https://your-link.com)  
+[Live Demo](https://rania-jb.github.io/Studio-de-projet-final-/)  
 
 VibeTunes est une application web moderne de lecteur de musique offrant une interface élégante et interactive. Elle permet d’écouter des morceaux, de gérer des favoris et de consulter l’historique des écoutes, le tout directement dans le navigateur, sans backend.
 
