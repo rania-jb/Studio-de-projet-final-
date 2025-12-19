@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeTunes - Music Player</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="app-header" class="glass">
+        <div id="header-container">
+            <div id="app-logo">
+                <div id="logo-icon" class="gradient-primary neon-glow">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18V5l12-2v13" />
+                        <circle cx="6" cy="18" r="3" />
+                        <circle cx="18" cy="16" r="3" />
+                    </svg>
+                </div>
+                <h1 id="app-title">VibeTunes</h1>
+            </div>
+
+            <nav id="nav-links">
+                <a href="#" id="nav-home" class="nav-link active">Accueil</a>
+                <a href="#favoris" id="nav-favorites" class="nav-link">Favoris</a>
+                <a href="#recently-played" id="nav-playlists" class="nav-link">Playlists</a>
+            </nav>
+
+            <div id="search-container">
+                <svg id="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input type="text" id="search-input" placeholder="Rechercher une chanson, un artiste...">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Music Player Section -->
+        <section id="music-player">
+            <div id="player-container">
+                <div id="player-card" class="glass-card">
+                    <!-- Favorite Button -->
+                    <button id="player-favorite-btn" aria-label="Ajouter aux favoris">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </button>
+
+                    <!-- Album Art -->
+                    <div id="album-art-container">
+                        <div id="album-art-glow"></div>
+                        <img id="current-album-art"
+                            src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop"
+                            alt="Album cover">
+                    </div>
+
+                    <!-- Song Info -->
+                    <div id="song-info">
+                        <h2 id="song-title">Midnight Dreams</h2>
+                        <p id="artist-name">Neon Pulse</p>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div id="progress-container">
+                        <div id="progress-bar">
+                            <div id="progress-fill" style="width: 35%;">
+                                <div id="progress-thumb"></div>
+                            </div>
+                        </div>
+                        <div id="time-display">
+                            <span id="current-time">1:24</span>
+                            <span id="total-duration">3:45</span>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div id="player-controls">
+                         
+
+                        <button id="prev-button" class="control-button" aria-label="Piste précédente">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="19 20 9 12 19 4 19 20" />
+                                <line x1="5" y1="19" x2="5" y2="5" />
+                            </svg>
+                        </button>
+
+                        <button id="play-pause-button" class="control-button" aria-label="Lecture/Pause">
+                            <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <polygon points="5 3 19 12 5 21 5 3" />
+                            </svg>
+                            <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                fill="currentColor" style="display: none;">
+                                <rect x="6" y="4" width="4" height="16" />
+                                <rect x="14" y="4" width="4" height="16" />
+                            </svg>
+                        </button>
+
+                        <button id="next-button" class="control-button" aria-label="Piste suivante">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="5 4 15 12 5 20 5 4" />
+                                <line x1="19" y1="5" x2="19" y2="19" />
+                            </svg>
+                        </button>
+
+                         
+                    </div>
+
+                    <!-- Volume -->
+                    <div id="volume-container">
+                        <svg id="volume-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                        </svg>
+                        <div id="volume-bar">
+                            <div id="volume-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Favoris Section -->
+        <section id="favoris" class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="icon">❤️</span>
+                    <span class="neon-highlight">Favoris</span>
+                    <span id="favorites-count" class="badge">0</span>
+                </h2>
+                <a href="#" id="favorites-view-all" class="view-all-link">Voir tout</a>
+            </div>
+
+            <div id="favorites-carousel" class="tracks-carousel">
+                <!-- Les favoris seront chargés dynamiquement -->
+                <div class="empty-state">
+                    <div class="empty-state-icon">❤️</div>
+                    <div class="empty-state-text">Aucune musique dans les favoris</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Récemment joué Section -->
+        <section id="recently-played" class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="icon">🕐</span>
+                    Récemment joué
+                </h2>
+                <a href="#" id="recent-view-all" class="view-all-link">Historique</a>
+            </div>
+
+            <div id="recent-list" class="recent-list">
+                <!-- Les musiques récemment jouées seront chargées dynamiquement -->
+                <div class="empty-state">
+                    <div class="empty-state-icon">🎵</div>
+                    <div class="empty-state-text">Aucune musique écoutée récemment</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Tracks Section -->
+        <section id="top-tracks" class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="icon">🔥</span>
+                    Top Tracks
+                </h2>
+                <a href="#" id="view-all-link" class="view-all-link">Voir tout</a>
+            </div>
+
+            <div id="tracks-carousel" class="tracks-carousel">
+                <!-- Les pistes seront chargées dynamiquement -->
+            </div>
+        </section>
+    </main>
+
+    <footer id="app-footer">
+        <p>© 2025 VibeTunes. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
