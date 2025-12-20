@@ -40,7 +40,7 @@ L’application propose un design moderne (glassmorphism, effets néon) et des f
 
     Accédez au dossier du projet :
 
-    cd vibetunes
+    cd nom_dossier
 
 
     Ouvrez le fichier index.html dans votre navigateur :
