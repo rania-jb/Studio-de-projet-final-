@@ -15,10 +15,6 @@ L’application propose un design moderne (glassmorphism, effets néon) et des f
 
     ⏭️ Piste suivante / précédente
 
-    🔀 Lecture aléatoire (shuffle)
-
-    🔁 Répétition des pistes
-
     ❤️ Gestion des favoris
 
     🕐 Historique des musiques récemment jouées
